@@ -1,0 +1,12 @@
+{
+ "categories": [
+  {"slug": "coffee", "name": "coffee", "code": "C", "blurb": "espresso machines and the gear around them.", "next": ["best budget espresso machines", "best espresso machines for beginners"]},
+  {"slug": "cleaning", "name": "cleaning", "code": "V", "blurb": "robot vacuums, cordless vacuums and the machines that clean so you don't.", "next": ["best robot vacuums for pet hair", "best cordless vacuums", "best robot vacuum and mop combos"]},
+  {"slug": "yard", "name": "yard", "code": "Y", "blurb": "battery leaf blowers, pressure washers and robot mowers.", "next": ["best electric pressure washers", "best robot lawn mowers"]}
+ ],
+ "coming": [
+  {"name": "home security", "lists": ["best outdoor security cameras without a subscription", "best doorbell cameras"]},
+  {"name": "car", "lists": ["best dash cams"]},
+  {"name": "air", "lists": ["best air purifiers for pets"]}
+ ]
+}

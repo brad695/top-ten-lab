@@ -1,0 +1,6 @@
+{
+  "name": "top-ten-lab",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "build": "node build.js", "preview": "node build.js && python3 -m http.server 4173 -d dist", "drafts": "node tools/drafts.js" }
+}

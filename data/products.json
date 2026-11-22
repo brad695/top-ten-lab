@@ -1,0 +1,916 @@
+{
+ "checked_labels": {
+  "2026-11-20": "nov 20, 2026",
+  "2026-11-21": "nov 21, 2026"
+ },
+ "sources": {
+  "coffee": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)",
+  "cleaning": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)",
+  "yard": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)"
+ },
+ "products": {
+  "B0B1JPPG2L": {
+   "name": "breville bambino",
+   "model": "bes450bss",
+   "brand": "breville",
+   "category": "coffee",
+   "price": 299.95,
+   "checked": "2026-11-21",
+   "rating": 4.0,
+   "ratings_count": 2740,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": null
+   },
+   "specs": [
+    "heating: thermojet, 3-sec heat-up (per listing)",
+    "temp: PID",
+    "pre-infusion: yes",
+    "grinder: none"
+   ],
+   "url": "https://www.amazon.com/dp/B0B1JPPG2L",
+   "image": "/assets/img/B0B1JPPG2L.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.breville.com/en-us/product/bes450",
+    "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BES450/BES450BSS1BUS1/pdp.png?pdp",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B07RQ3NL76": {
+   "name": "gaggia e24",
+   "model": "ri9380/46",
+   "brand": "gaggia",
+   "category": "coffee",
+   "price": 449.76,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 3227,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": "9-bar extraction"
+   },
+   "specs": [
+    "portafilter: 58mm commercial",
+    "extraction: 9 bar",
+    "valve: commercial 3-way solenoid",
+    "steam: commercial wand",
+    "housing: solid steel, made in italy"
+   ],
+   "url": "https://www.amazon.com/dp/B07RQ3NL76",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "gaggia-na.com only has close-up/lifestyle shots, no clean full-product image"
+   }
+  },
+  "B0H7YPF966": {
+   "name": "de'longhi la specialista arte evo",
+   "model": null,
+   "brand": "de'longhi",
+   "category": "coffee",
+   "price": 449.95,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 71,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "conical, 15",
+    "pump": "15 bar"
+   },
+   "specs": [
+    "grinder: conical burr, 15 settings",
+    "pump: 15 bar (9-bar extraction)",
+    "temp settings: 3",
+    "cold brew: yes, under 5 min (per listing)"
+   ],
+   "url": "https://www.amazon.com/dp/B0H7YPF966",
+   "image": "/assets/img/B0H7YPF966.jpg",
+   "low_ratings": true,
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.delonghi.com/en-us/p/la-specialista-arte-la-specialista-arte-evo-manual-coffee-maker-ec9255.m-ex2/EC9250M.html?pid=0132126162",
+    "file": "https://dam.delonghi.com/902x902/assets/363196",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B07JVD78TT": {
+   "name": "breville bambino plus",
+   "model": "bes500bss",
+   "brand": "breville",
+   "category": "coffee",
+   "price": 489.97,
+   "checked": "2026-11-21",
+   "rating": 4.1,
+   "ratings_count": 3062,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": null
+   },
+   "specs": [
+    "steam: automatic, adjustable temp/texture",
+    "portafilter: 54mm, 19g dose",
+    "heating: thermojet, 3-sec (per listing)",
+    "temp: PID"
+   ],
+   "url": "https://www.amazon.com/dp/B07JVD78TT",
+   "image": "/assets/img/B07JVD78TT.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.breville.com/en-us/product/bes500",
+    "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BES500/BES500BSS1BUS1/pdp_1300px.png?pdp",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B09X3WGJ3R": {
+   "name": "casabrews cm5418",
+   "model": "cm5418",
+   "brand": "casabrews",
+   "category": "coffee",
+   "price": 111.99,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 8463,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": "20 bar"
+   },
+   "specs": [
+    "pump: 20 bar",
+    "boiler: 1350W",
+    "tank: 34oz",
+    "pressure gauge: yes"
+   ],
+   "url": "https://www.amazon.com/dp/B09X3WGJ3R",
+   "image": "/assets/img/B09X3WGJ3R.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.casabrews.com/products/cm5418",
+    "file": "https://www.casabrews.com/cdn/shop/files/casabrews_cm5418.jpg?v=1794158615&width=1200",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0HDRXP78P": {
+   "name": "amzchef espresso machine with grinder",
+   "model": null,
+   "brand": "amzchef",
+   "category": "coffee",
+   "price": 199.48,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 1313,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "conical, 40",
+    "pump": null
+   },
+   "specs": [
+    "grinder: 40mm conical, 40 settings",
+    "portafilter: 58mm",
+    "tank: 1.8L",
+    "power: 1500W"
+   ],
+   "url": "https://www.amazon.com/dp/B0HDRXP78P",
+   "image": "/assets/img/B0HDRXP78P.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://iamzchef.com/products/espresso-machine-with-grinder-1500w",
+    "file": "https://iamzchef.com/cdn/shop/files/AMZCHEF-Espresso-Machine-with-Grinder-1500W-1.jpg?v=1791972688",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0DQWC47JN": {
+   "name": "de'longhi classic signature",
+   "model": null,
+   "brand": "de'longhi",
+   "category": "coffee",
+   "price": 149.95,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 1127,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": "15 bar"
+   },
+   "specs": [
+    "pump: 15 bar",
+    "heating: thermoblock",
+    "presets: single/double",
+    "frother: dual-mode"
+   ],
+   "url": "https://www.amazon.com/dp/B0DQWC47JN",
+   "image": "/assets/img/B0DQWC47JN.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.delonghi.com/en-us/p/de-longhi-classic-de-longhi-classic-espresso-machine/EM450M.html?pid=0132105033",
+    "file": "https://dam.delonghi.com/600x600/assets/318086",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0D53126XJ": {
+   "name": "casabrews ultra",
+   "model": null,
+   "brand": "casabrews",
+   "category": "coffee",
+   "price": 180.49,
+   "checked": "2026-11-21",
+   "rating": 4.5,
+   "ratings_count": 938,
+   "attrs": {
+    "type": "semi-auto",
+    "grinder": "none",
+    "pump": "20 bar"
+   },
+   "specs": [
+    "pump: 20 bar",
+    "temp settings: 4",
+    "tank: 73oz",
+    "display: lcd"
+   ],
+   "url": "https://www.amazon.com/dp/B0D53126XJ",
+   "image": "/assets/img/B0D53126XJ.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.casabrews.com/products/casabrews-ultra-espresso-machine",
+    "file": "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/casabrews_ultra_3d8a6fc9-69ad-41df-8558-19b505a73161.jpg?v=1794158615",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0GZW8QCGM": {
+   "name": "philips 2300 lattego",
+   "model": "ep2330/14",
+   "brand": "philips",
+   "category": "coffee",
+   "price": 499.99,
+   "checked": "2026-11-21",
+   "rating": 4.2,
+   "ratings_count": 79,
+   "attrs": {
+    "type": "super-auto",
+    "grinder": "ceramic",
+    "pump": "15 bar"
+   },
+   "specs": [
+    "type: bean-to-cup",
+    "grinder: ceramic",
+    "pump: 15 bar",
+    "milk: lattego, 3 parts, no tubes"
+   ],
+   "url": "https://www.amazon.com/dp/B0GZW8QCGM",
+   "image": null,
+   "low_ratings": true,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "philips US page shows EP2330/10, not the EP2330/14 we list"
+   }
+  },
+  "B073ZGWN12": {
+   "name": "nespresso essenza mini by breville",
+   "model": null,
+   "brand": "nespresso",
+   "category": "coffee",
+   "price": 179.95,
+   "checked": "2026-11-21",
+   "rating": 4.5,
+   "ratings_count": 5120,
+   "attrs": {
+    "type": "capsule",
+    "grinder": "n/a",
+    "pump": "19 bar"
+   },
+   "specs": [
+    "type: capsule",
+    "pump: 19 bar",
+    "heat-up: 25 sec",
+    "cup sizes: 2 programmable"
+   ],
+   "url": "https://www.amazon.com/dp/B073ZGWN12",
+   "image": "/assets/img/B073ZGWN12.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.breville.com/en-us/product/bec220",
+    "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BEC220/BEC220BLK1AUC1.png?pdp",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0FWK41WF2": {
+   "name": "eufy c28",
+   "model": null,
+   "brand": "eufy",
+   "category": "cleaning",
+   "price": 379.99,
+   "checked": "2026-11-21",
+   "rating": 4.4,
+   "ratings_count": 42517,
+   "attrs": {
+    "suction": "15,000 Pa",
+    "dock": "empties, washes + dries mop",
+    "mop": "roller",
+    "nav": "LiDAR, no camera"
+   },
+   "specs": [
+    "suction: 15,000 Pa",
+    "mop: 28cm hydrojet roller, self-cleaning",
+    "dock: 3L bag, mop wash, 50°C hot-air dry",
+    "hands-off: up to 75 days (per listing)",
+    "long hair: up to 30cm without wrapping (per listing)",
+    "noise: 54.89 dB (per listing)"
+   ],
+   "url": "https://www.amazon.com/dp/B0FWK41WF2",
+   "image": "/assets/img/B0FWK41WF2.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.eufy.com/products/t211a110",
+    "file": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/1_7d5fdbdf-d6a7-4f7f-87cc-0e9a2b26fd42.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0FK2HPNCB": {
+   "name": "eufy e25",
+   "model": null,
+   "brand": "eufy",
+   "category": "cleaning",
+   "price": 569.96,
+   "checked": "2026-11-21",
+   "rating": 4.4,
+   "ratings_count": 59680,
+   "attrs": {
+    "suction": "20,000 Pa",
+    "dock": "empties, washes, dries, refills",
+    "mop": "roller",
+    "nav": "LiDAR"
+   },
+   "specs": [
+    "suction: 20,000 Pa",
+    "mop: hydrojet roller",
+    "dock: 3L bag (~75 days), auto-refill",
+    "edges: cornerrover arm",
+    "runtime: 125 min, vacuum + mop",
+    "maps: up to 5 floor plans"
+   ],
+   "url": "https://www.amazon.com/dp/B0FK2HPNCB",
+   "image": "/assets/img/B0FK2HPNCB.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.eufy.com/products/t2353121",
+    "file": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/T2353111_T2353A10_T2353G11_T2353N11_T2353T11_T2353V11__ProductImage_1_1_1_1_1.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0GJ5S4V78": {
+   "name": "ecovacs deebot t90 pro omni",
+   "model": null,
+   "brand": "ecovacs",
+   "category": "cleaning",
+   "price": 499.0,
+   "checked": "2026-11-21",
+   "rating": 4.4,
+   "ratings_count": 652,
+   "attrs": {
+    "suction": "30,000 Pa",
+    "dock": "self-washing roller",
+    "mop": "roller",
+    "nav": "—"
+   },
+   "specs": [
+    "suction: 30,000 Pa",
+    "mop: 10.6-inch ozmo roller 3.0",
+    "edges: roller extends 0.6 in (truedge 3.0)",
+    "carpets: 0.6-inch roller lift, carpets-first mode",
+    "hair: zerotangle 4.0"
+   ],
+   "url": "https://www.amazon.com/dp/B0GJ5S4V78",
+   "image": "/assets/img/B0GJ5S4V78.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-t90-pro-omni",
+    "file": "https://site-static.ecovacs.com/upload/us/image/product/2026/02/28/054338_3895$deebot-t90-black-new-arrival-920x920-5.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0FSJPFDPV": {
+   "name": "dreame l40 ultra gen 2",
+   "model": null,
+   "brand": "dreame",
+   "category": "cleaning",
+   "price": 474.98,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 1053,
+   "attrs": {
+    "suction": "25,000 Pa",
+    "dock": "self-cleaning, all-in-one",
+    "mop": "pads, extending",
+    "nav": "obstacle avoidance"
+   },
+   "specs": [
+    "suction: 25,000 Pa, 5 levels",
+    "corners: brush + mop extend",
+    "carpet: 0.41 in mop lift, 4 carpet modes",
+    "battery: 5,200 mAh",
+    "runtime: up to 231 min in quiet mode (per listing)"
+   ],
+   "url": "https://www.amazon.com/dp/B0FSJPFDPV",
+   "image": "/assets/img/B0FSJPFDPV.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.dreametech.com/products/l40-ultra-gen2-robot-vacuum",
+    "file": "https://www.dreametech.com/cdn/shop/files/L40_Ultra_Gen2-white_1200x1200.webp?v=1765353165",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0G64MM1HM": {
+   "name": "roborock saros 20",
+   "model": null,
+   "brand": "roborock",
+   "category": "cleaning",
+   "price": 989.99,
+   "checked": "2026-11-21",
+   "rating": 4.2,
+   "ratings_count": 4217,
+   "attrs": {
+    "suction": "36,000 Pa",
+    "dock": "212°F mop wash, hot-air dry",
+    "mop": "pads, extending",
+    "nav": "3D ToF + RGB camera"
+   },
+   "specs": [
+    "suction: 36,000 Pa",
+    "obstacles: recognizes 300+ (rgb camera)",
+    "height: fits under 3.13 in furniture",
+    "thresholds: crosses up to 3.46 in double steps",
+    "dock: 212°F hot water wash, 131°F drying"
+   ],
+   "url": "https://www.amazon.com/dp/B0G64MM1HM",
+   "image": "/assets/img/B0G64MM1HM.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://us.roborock.com/products/roborock-saros-20",
+    "file": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/CPS.png?v=1784799292",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0GGRSMXKN": {
+   "name": "roborock qrevo s pro",
+   "model": null,
+   "brand": "roborock",
+   "category": "cleaning",
+   "price": 379.99,
+   "checked": "2026-11-21",
+   "rating": 4.0,
+   "ratings_count": 2098,
+   "attrs": {
+    "suction": "18,500 Pa",
+    "dock": "empties, washes + dries mop",
+    "mop": "dual mops",
+    "nav": "obstacle detection"
+   },
+   "specs": [
+    "suction: 18,500 Pa",
+    "dock: 2.7L bag, 7–9 weeks",
+    "mop wash: 167°F, 113°F drying",
+    "carpet: 10mm mop lift, boosted suction",
+    "noise: 55 dB (per listing)"
+   ],
+   "url": "https://www.amazon.com/dp/B0GGRSMXKN",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "roborock US store image has Black Friday price banner baked in"
+   }
+  },
+  "B09H8CWFNK": {
+   "name": "shark ai ultra",
+   "model": "av2501s",
+   "brand": "shark",
+   "category": "cleaning",
+   "price": 259.99,
+   "checked": "2026-11-21",
+   "rating": 4.0,
+   "ratings_count": 34851,
+   "attrs": {
+    "suction": "—",
+    "dock": "bagless self-empty",
+    "mop": "none",
+    "nav": "360° LiDAR"
+   },
+   "specs": [
+    "dock: bagless, up to 30 days",
+    "filter: true HEPA (per listing)",
+    "nav: 360° LiDAR, matrix clean grid",
+    "runtime: up to 120 min",
+    "mop: none"
+   ],
+   "url": "https://www.amazon.com/dp/B09H8CWFNK",
+   "image": "/assets/img/B09H8CWFNK.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.sharkninja.com/shark-ai-ultra-robot-self-empty/AV2501S.html",
+    "file": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/AV2501S_01.jpg",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0DWX69JVG": {
+   "name": "roborock q7 m5+",
+   "model": null,
+   "brand": "roborock",
+   "category": "cleaning",
+   "price": 199.99,
+   "checked": "2026-11-21",
+   "rating": 4.0,
+   "ratings_count": 25712,
+   "attrs": {
+    "suction": "10,000 Pa",
+    "dock": "self-empty",
+    "mop": "vacuum + mop",
+    "nav": "LiDAR"
+   },
+   "specs": [
+    "suction: 10,000 Pa",
+    "dock: 2.7L sealed bag, 7–9 weeks",
+    "nav: precisense LiDAR",
+    "mop: 3 water-flow settings",
+    "brushes: dual anti-tangle"
+   ],
+   "url": "https://www.amazon.com/dp/B0DWX69JVG",
+   "image": "/assets/img/B0DWX69JVG.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://us.roborock.com/products/roborock-q7-m5-plus",
+    "file": "https://us.roborock.com/cdn/shop/files/Talc_C_Pro_B_Set_11d6b30a-032c-42c4-a122-daaf14ae99a6_1200x1200.jpg?v=1757903621",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0DX6KZR9T": {
+   "name": "irobot roomba 105 vac",
+   "model": null,
+   "brand": "irobot",
+   "category": "cleaning",
+   "price": 141.55,
+   "checked": "2026-11-21",
+   "rating": 4.1,
+   "ratings_count": 33324,
+   "attrs": {
+    "suction": "—",
+    "dock": "charging only",
+    "mop": "none",
+    "nav": "LiDAR"
+   },
+   "specs": [
+    "nav: clearview LiDAR",
+    "dock: charging base, no self-empty",
+    "cleaning: 3-stage, edge-sweeping brush",
+    "app: room targeting, keep-out zones",
+    "mop: none"
+   ],
+   "url": "https://www.amazon.com/dp/B0DX6KZR9T",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "irobot.com images show the AutoEmpty-dock version, not this charging-base model"
+   }
+  },
+  "B08R9LK9K3": {
+   "name": "lefant m210",
+   "model": null,
+   "brand": "lefant",
+   "category": "cleaning",
+   "price": 85.49,
+   "checked": "2026-11-21",
+   "rating": 4.1,
+   "ratings_count": 16430,
+   "attrs": {
+    "suction": "—",
+    "dock": "charging only",
+    "mop": "none",
+    "nav": "infrared sensors"
+   },
+   "specs": [
+    "height: 2.99 in, 11 in wide",
+    "runtime: up to 120 min (per listing)",
+    "modes: 6, incl. scheduled",
+    "nav: infrared anti-collision, no LiDAR",
+    "mop: none"
+   ],
+   "url": "https://www.amazon.com/dp/B08R9LK9K3",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "lefant official store no longer lists the base M210 (only M210P/Pro/Omni)"
+   }
+  },
+  "B06Y52TZB2": {
+   "name": "ego power+ 530 cfm blower",
+   "model": "lb5302",
+   "brand": "ego",
+   "category": "yard",
+   "price": 199.99,
+   "checked": "2026-11-21",
+   "rating": 4.5,
+   "ratings_count": 6723,
+   "attrs": {
+    "airflow": "530 CFM",
+    "speed": "110 MPH",
+    "battery": "2.5Ah included",
+    "runtime": "up to 75 min"
+   },
+   "specs": [
+    "airflow: up to 530 CFM (turbo)",
+    "speed: up to 110 MPH",
+    "battery: 2.5Ah, included",
+    "runtime: up to 75 min",
+    "charge: 50 min (per listing)",
+    "motor: brushless"
+   ],
+   "url": "https://www.amazon.com/dp/B06Y52TZB2",
+   "image": "/assets/img/B06Y52TZB2.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://egopowerplus.com/blower-530cfm/",
+    "file": "https://egopowerplus.com/media/catalog/product/l/b/lb5300_1_1.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B09RNDQCV3": {
+   "name": "ego power+ 765 cfm blower",
+   "model": "lb7654",
+   "brand": "ego",
+   "category": "yard",
+   "price": 299.0,
+   "checked": "2026-11-21",
+   "rating": 4.4,
+   "ratings_count": 3598,
+   "attrs": {
+    "airflow": "765 CFM",
+    "speed": "200 MPH",
+    "battery": "5.0Ah included",
+    "runtime": "up to 90 min"
+   },
+   "specs": [
+    "airflow: up to 765 CFM (turbo)",
+    "speed: up to 200 MPH",
+    "battery: 5.0Ah, included",
+    "runtime: up to 90 min",
+    "charge: 70 min (per listing)",
+    "control: cruise-control dial"
+   ],
+   "url": "https://www.amazon.com/dp/B09RNDQCV3",
+   "image": "/assets/img/B09RNDQCV3.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://egopowerplus.com/blower-765cfm/",
+    "file": "https://egopowerplus.com/media/catalog/product/l/b/lb7650_ego_leaf-blower_21-0817_on-white_3q-up-bare_1000_1.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B086PRNWS1": {
+   "name": "greenworks 40v axial blower",
+   "model": null,
+   "brand": "greenworks",
+   "category": "yard",
+   "price": 129.99,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 488,
+   "attrs": {
+    "airflow": "450 CFM",
+    "speed": "120 MPH",
+    "battery": "4.0Ah included",
+    "runtime": "—"
+   },
+   "specs": [
+    "airflow: 450 CFM",
+    "speed: 120 MPH",
+    "battery: 4.0Ah + charger, included",
+    "warranty: 3-yr tool, 3-yr battery",
+    "platform: 40V, 75+ tools"
+   ],
+   "url": "https://www.amazon.com/dp/B086PRNWS1",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "greenworks US product page 404; Canada page is a different SKU"
+   }
+  },
+  "B0DSFB2WBB": {
+   "name": "ego power+ 880 cfm blower",
+   "model": "lb8803-2",
+   "brand": "ego",
+   "category": "yard",
+   "price": 379.0,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 656,
+   "attrs": {
+    "airflow": "880 CFM",
+    "speed": "200 MPH",
+    "battery": "2 × 4.0Ah included",
+    "runtime": "up to 90 min"
+   },
+   "specs": [
+    "airflow: up to 880 CFM (turbo)",
+    "speed: up to 200 MPH",
+    "battery: two 4.0Ah, included",
+    "runtime: up to 90 min",
+    "display: digital, battery + cruise status"
+   ],
+   "url": "https://www.amazon.com/dp/B0DSFB2WBB",
+   "image": "/assets/img/B0DSFB2WBB.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://egopowerplus.com/power-880-cfm-blower-lb8800/",
+    "file": "https://egopowerplus.com/media/catalog/product/l/b/lb8803-2_ego_880-leafblower_3q_24-0813_main_1000.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B00YCKAWAM": {
+   "name": "makita 36v (18v x2) lxt blower",
+   "model": "xbu02z",
+   "brand": "makita",
+   "category": "yard",
+   "price": 159.99,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 731,
+   "attrs": {
+    "airflow": "—",
+    "speed": "120 MPH",
+    "battery": "tool only (2 × 18V)",
+    "runtime": "up to 28 min*"
+   },
+   "specs": [
+    "speed: up to 120 MPH",
+    "noise: 61 dB(A) (ANSI B175.2, per listing)",
+    "control: 6-stage dial + variable trigger",
+    "runtime: up to 28 min on two 5.0Ah (not included)",
+    "battery: tool only"
+   ],
+   "url": "https://www.amazon.com/dp/B00YCKAWAM",
+   "image": "/assets/img/B00YCKAWAM.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.makitatools.com/products/details/XBU02Z",
+    "file": "https://cdn.makitatools.com/apps/cms/img/xbu/4fe71f70-c856-4686-a005-f6f54df5c7b2_xbu02z_p_500px.png",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B09TG2TVG8": {
+   "name": "milwaukee m18 blower kit",
+   "model": "2724-21hd",
+   "brand": "milwaukee",
+   "category": "yard",
+   "price": 375.0,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 211,
+   "attrs": {
+    "airflow": "450 CFM",
+    "speed": "120 MPH",
+    "battery": "8.0Ah included",
+    "runtime": "—"
+   },
+   "specs": [
+    "airflow: 450 CFM",
+    "speed: 120 MPH",
+    "battery: 8.0Ah + rapid charger, included",
+    "speeds: high / low",
+    "motor: brushless"
+   ],
+   "url": "https://www.amazon.com/dp/B09TG2TVG8",
+   "image": "/assets/img/B09TG2TVG8.jpg",
+   "low_ratings": true,
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.milwaukeetool.com/products/details/m18-fuel-blower-kit/2724-21hd",
+    "file": "https://www.milwaukeetool.com/--/web-images/sc/ca3f37837a474c35b0e503cb9275e841?hash=f022db2cd22a0c472bc63fc75751c362&lang=en&w=800&h=800",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B07MFW7PNC": {
+   "name": "worx 20v blower",
+   "model": "wg547",
+   "brand": "worx",
+   "category": "yard",
+   "price": 69.99,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 3871,
+   "attrs": {
+    "airflow": "360 CFM",
+    "speed": "—",
+    "battery": "—",
+    "runtime": "—"
+   },
+   "specs": [
+    "airflow: up to 360 CFM",
+    "weight: 4.4 lb with battery (per listing)",
+    "speeds: 2",
+    "platform: 20V powershare",
+    "fan: turbine"
+   ],
+   "url": "https://www.amazon.com/dp/B07MFW7PNC",
+   "image": null,
+   "image_source": {
+    "type": "placeholder",
+    "reason": "worx.com product page renders images client-side; only banner art found"
+   }
+  },
+  "B0D4Y54FBP": {
+   "name": "ryobi 40v blower",
+   "model": "ry40lb01b",
+   "brand": "ryobi",
+   "category": "yard",
+   "price": 118.92,
+   "checked": "2026-11-21",
+   "rating": 4.6,
+   "ratings_count": 332,
+   "attrs": {
+    "airflow": "550 CFM",
+    "speed": "120 MPH",
+    "battery": "tool only",
+    "runtime": "—"
+   },
+   "specs": [
+    "airflow: 550 CFM",
+    "speed: 120 MPH",
+    "battery: tool only, no charger",
+    "platform: ryobi 40V"
+   ],
+   "url": "https://www.amazon.com/dp/B0D4Y54FBP",
+   "image": "/assets/img/B0D4Y54FBP.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.ryobitools.com/products/46396053169",
+    "file": "https://cdn.shopify.com/s/files/1/0651/3668/9323/files/e6350dfcb46640289f66bb48a122ad27.jpg?v=1774891195",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B01BNMP6CU": {
+   "name": "black+decker 20v max sweeper",
+   "model": "lsw221",
+   "brand": "black+decker",
+   "category": "yard",
+   "price": 67.13,
+   "checked": "2026-11-21",
+   "rating": 4.1,
+   "ratings_count": 18545,
+   "attrs": {
+    "airflow": "—",
+    "speed": "130 MPH",
+    "battery": "1.5Ah included",
+    "runtime": "—"
+   },
+   "specs": [
+    "speed: up to 130 MPH",
+    "weight: 3.7 lb",
+    "battery: 20V MAX 1.5Ah, included",
+    "best on: decks, driveways, garages (per listing)"
+   ],
+   "url": "https://www.amazon.com/dp/B01BNMP6CU",
+   "image": "/assets/img/B01BNMP6CU.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.blackanddecker.com/products/lsw221",
+    "file": "https://www.blackanddecker.com/cdn/shop/products/LSW221_2_Primary.jpg?v=1663274529",
+    "fetched": "2026-11-21"
+   }
+  },
+  "B0C9MZ43W3": {
+   "name": "husqvarna leaf blaster 350iB",
+   "model": "970 56 99-04",
+   "brand": "husqvarna",
+   "category": "yard",
+   "price": 323.4,
+   "checked": "2026-11-21",
+   "rating": 4.3,
+   "ratings_count": 724,
+   "attrs": {
+    "airflow": "800 CFM",
+    "speed": "200 MPH",
+    "battery": "7.5Ah",
+    "runtime": "—"
+   },
+   "specs": [
+    "airflow: up to 800 CFM",
+    "speed: up to 200 MPH",
+    "motor: brushless",
+    "battery: 40V 7.5Ah + charger (per listing)",
+    "boost mode + cruise control",
+    "built-in debris scraper"
+   ],
+   "url": "https://www.amazon.com/dp/B0C9MZ43W3",
+   "image": "/assets/img/B0C9MZ43W3.jpg",
+   "image_source": {
+    "type": "manufacturer",
+    "page": "https://www.husqvarna.com/us/leaf-blowers/350ib-leaf-blaster-battery-and-charger-included/",
+    "file": "https://www.husqvarna.com/-/images/aprimo/husqvarna/blowers/photos/studio/vb-856607.webp?format=WEBP_LANDSCAPE_CONTAIN_XXL",
+    "fetched": "2026-11-21"
+   }
+  }
+ }
+}

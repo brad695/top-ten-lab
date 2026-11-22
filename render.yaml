@@ -1,0 +1,18 @@
+services:
+  - type: web
+    runtime: static
+    name: top-ten-lab
+    branch: main
+    autoDeploy: true
+    buildCommand: node build.js
+    staticPublishPath: dist
+    envVars:
+      - key: AFFILIATE_TAG
+        value: ""   # placeholder: buy links stay untagged until Brad adds his Associates tag
+    routes:
+      - type: redirect
+        source: /best-espresso-machines-under-500/
+        destination: /coffee/best-espresso-machines-under-500/
+      - type: redirect
+        source: /about/
+        destination: /how-we-rank/

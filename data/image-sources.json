@@ -1,0 +1,198 @@
+{
+ "B0B1JPPG2L": {
+  "name": "breville bambino",
+  "type": "manufacturer",
+  "page": "https://www.breville.com/en-us/product/bes450",
+  "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BES450/BES450BSS1BUS1/pdp.png?pdp",
+  "fetched": "2026-11-21"
+ },
+ "B07RQ3NL76": {
+  "name": "gaggia e24",
+  "type": "placeholder",
+  "reason": "gaggia-na.com only has close-up/lifestyle shots, no clean full-product image"
+ },
+ "B0H7YPF966": {
+  "name": "de'longhi la specialista arte evo",
+  "type": "manufacturer",
+  "page": "https://www.delonghi.com/en-us/p/la-specialista-arte-la-specialista-arte-evo-manual-coffee-maker-ec9255.m-ex2/EC9250M.html?pid=0132126162",
+  "file": "https://dam.delonghi.com/902x902/assets/363196",
+  "fetched": "2026-11-21"
+ },
+ "B07JVD78TT": {
+  "name": "breville bambino plus",
+  "type": "manufacturer",
+  "page": "https://www.breville.com/en-us/product/bes500",
+  "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BES500/BES500BSS1BUS1/pdp_1300px.png?pdp",
+  "fetched": "2026-11-21"
+ },
+ "B09X3WGJ3R": {
+  "name": "casabrews cm5418",
+  "type": "manufacturer",
+  "page": "https://www.casabrews.com/products/cm5418",
+  "file": "https://www.casabrews.com/cdn/shop/files/casabrews_cm5418.jpg?v=1794158615&width=1200",
+  "fetched": "2026-11-21"
+ },
+ "B0HDRXP78P": {
+  "name": "amzchef espresso machine with grinder",
+  "type": "manufacturer",
+  "page": "https://iamzchef.com/products/espresso-machine-with-grinder-1500w",
+  "file": "https://iamzchef.com/cdn/shop/files/AMZCHEF-Espresso-Machine-with-Grinder-1500W-1.jpg?v=1791972688",
+  "fetched": "2026-11-21"
+ },
+ "B0DQWC47JN": {
+  "name": "de'longhi classic signature",
+  "type": "manufacturer",
+  "page": "https://www.delonghi.com/en-us/p/de-longhi-classic-de-longhi-classic-espresso-machine/EM450M.html?pid=0132105033",
+  "file": "https://dam.delonghi.com/600x600/assets/318086",
+  "fetched": "2026-11-21"
+ },
+ "B0D53126XJ": {
+  "name": "casabrews ultra",
+  "type": "manufacturer",
+  "page": "https://www.casabrews.com/products/casabrews-ultra-espresso-machine",
+  "file": "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/casabrews_ultra_3d8a6fc9-69ad-41df-8558-19b505a73161.jpg?v=1794158615",
+  "fetched": "2026-11-21"
+ },
+ "B0GZW8QCGM": {
+  "name": "philips 2300 lattego",
+  "type": "placeholder",
+  "reason": "philips US page shows EP2330/10, not the EP2330/14 we list"
+ },
+ "B073ZGWN12": {
+  "name": "nespresso essenza mini by breville",
+  "type": "manufacturer",
+  "page": "https://www.breville.com/en-us/product/bec220",
+  "file": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BEC220/BEC220BLK1AUC1.png?pdp",
+  "fetched": "2026-11-21"
+ },
+ "B0FWK41WF2": {
+  "name": "eufy c28",
+  "type": "manufacturer",
+  "page": "https://www.eufy.com/products/t211a110",
+  "file": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/1_7d5fdbdf-d6a7-4f7f-87cc-0e9a2b26fd42.png",
+  "fetched": "2026-11-21"
+ },
+ "B0FK2HPNCB": {
+  "name": "eufy e25",
+  "type": "manufacturer",
+  "page": "https://www.eufy.com/products/t2353121",
+  "file": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/T2353111_T2353A10_T2353G11_T2353N11_T2353T11_T2353V11__ProductImage_1_1_1_1_1.png",
+  "fetched": "2026-11-21"
+ },
+ "B0GJ5S4V78": {
+  "name": "ecovacs deebot t90 pro omni",
+  "type": "manufacturer",
+  "page": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-t90-pro-omni",
+  "file": "https://site-static.ecovacs.com/upload/us/image/product/2026/02/28/054338_3895$deebot-t90-black-new-arrival-920x920-5.png",
+  "fetched": "2026-11-21"
+ },
+ "B0FSJPFDPV": {
+  "name": "dreame l40 ultra gen 2",
+  "type": "manufacturer",
+  "page": "https://www.dreametech.com/products/l40-ultra-gen2-robot-vacuum",
+  "file": "https://www.dreametech.com/cdn/shop/files/L40_Ultra_Gen2-white_1200x1200.webp?v=1765353165",
+  "fetched": "2026-11-21"
+ },
+ "B0G64MM1HM": {
+  "name": "roborock saros 20",
+  "type": "manufacturer",
+  "page": "https://us.roborock.com/products/roborock-saros-20",
+  "file": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/CPS.png?v=1784799292",
+  "fetched": "2026-11-21"
+ },
+ "B0GGRSMXKN": {
+  "name": "roborock qrevo s pro",
+  "type": "placeholder",
+  "reason": "roborock US store image has Black Friday price banner baked in"
+ },
+ "B09H8CWFNK": {
+  "name": "shark ai ultra",
+  "type": "manufacturer",
+  "page": "https://www.sharkninja.com/shark-ai-ultra-robot-self-empty/AV2501S.html",
+  "file": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/AV2501S_01.jpg",
+  "fetched": "2026-11-21"
+ },
+ "B0DWX69JVG": {
+  "name": "roborock q7 m5+",
+  "type": "manufacturer",
+  "page": "https://us.roborock.com/products/roborock-q7-m5-plus",
+  "file": "https://us.roborock.com/cdn/shop/files/Talc_C_Pro_B_Set_11d6b30a-032c-42c4-a122-daaf14ae99a6_1200x1200.jpg?v=1757903621",
+  "fetched": "2026-11-21"
+ },
+ "B0DX6KZR9T": {
+  "name": "irobot roomba 105 vac",
+  "type": "placeholder",
+  "reason": "irobot.com images show the AutoEmpty-dock version, not this charging-base model"
+ },
+ "B08R9LK9K3": {
+  "name": "lefant m210",
+  "type": "placeholder",
+  "reason": "lefant official store no longer lists the base M210 (only M210P/Pro/Omni)"
+ },
+ "B06Y52TZB2": {
+  "name": "ego power+ 530 cfm blower",
+  "type": "manufacturer",
+  "page": "https://egopowerplus.com/blower-530cfm/",
+  "file": "https://egopowerplus.com/media/catalog/product/l/b/lb5300_1_1.png",
+  "fetched": "2026-11-21"
+ },
+ "B09RNDQCV3": {
+  "name": "ego power+ 765 cfm blower",
+  "type": "manufacturer",
+  "page": "https://egopowerplus.com/blower-765cfm/",
+  "file": "https://egopowerplus.com/media/catalog/product/l/b/lb7650_ego_leaf-blower_21-0817_on-white_3q-up-bare_1000_1.png",
+  "fetched": "2026-11-21"
+ },
+ "B086PRNWS1": {
+  "name": "greenworks 40v axial blower",
+  "type": "placeholder",
+  "reason": "greenworks US product page 404; Canada page is a different SKU"
+ },
+ "B0DSFB2WBB": {
+  "name": "ego power+ 880 cfm blower",
+  "type": "manufacturer",
+  "page": "https://egopowerplus.com/power-880-cfm-blower-lb8800/",
+  "file": "https://egopowerplus.com/media/catalog/product/l/b/lb8803-2_ego_880-leafblower_3q_24-0813_main_1000.png",
+  "fetched": "2026-11-21"
+ },
+ "B00YCKAWAM": {
+  "name": "makita 36v (18v x2) lxt blower",
+  "type": "manufacturer",
+  "page": "https://www.makitatools.com/products/details/XBU02Z",
+  "file": "https://cdn.makitatools.com/apps/cms/img/xbu/4fe71f70-c856-4686-a005-f6f54df5c7b2_xbu02z_p_500px.png",
+  "fetched": "2026-11-21"
+ },
+ "B09TG2TVG8": {
+  "name": "milwaukee m18 blower kit",
+  "type": "manufacturer",
+  "page": "https://www.milwaukeetool.com/products/details/m18-fuel-blower-kit/2724-21hd",
+  "file": "https://www.milwaukeetool.com/--/web-images/sc/ca3f37837a474c35b0e503cb9275e841?hash=f022db2cd22a0c472bc63fc75751c362&lang=en&w=800&h=800",
+  "fetched": "2026-11-21"
+ },
+ "B07MFW7PNC": {
+  "name": "worx 20v blower",
+  "type": "placeholder",
+  "reason": "worx.com product page renders images client-side; only banner art found"
+ },
+ "B0D4Y54FBP": {
+  "name": "ryobi 40v blower",
+  "type": "manufacturer",
+  "page": "https://www.ryobitools.com/products/46396053169",
+  "file": "https://cdn.shopify.com/s/files/1/0651/3668/9323/files/e6350dfcb46640289f66bb48a122ad27.jpg?v=1774891195",
+  "fetched": "2026-11-21"
+ },
+ "B01BNMP6CU": {
+  "name": "black+decker 20v max sweeper",
+  "type": "manufacturer",
+  "page": "https://www.blackanddecker.com/products/lsw221",
+  "file": "https://www.blackanddecker.com/cdn/shop/products/LSW221_2_Primary.jpg?v=1663274529",
+  "fetched": "2026-11-21"
+ },
+ "B0C9MZ43W3": {
+  "name": "husqvarna leaf blaster 350iB",
+  "type": "manufacturer",
+  "page": "https://www.husqvarna.com/us/leaf-blowers/350ib-leaf-blaster-battery-and-charger-included/",
+  "file": "https://www.husqvarna.com/-/images/aprimo/husqvarna/blowers/photos/studio/vb-856607.webp?format=WEBP_LANDSCAPE_CONTAIN_XXL",
+  "fetched": "2026-11-21"
+ }
+}
