@@ -87,7 +87,7 @@ function renderList(list, db, cat, cats) {
     <span class="badge">${esc(p.label)}</span>
     <h3>${esc(d.name)}${d.model ? ` <span class="model">${esc(d.model)}</span>` : ''}</h3>
     <div class="meta">
-      <span class="price">${money(d.price)}</span><span class="checked">checked ${db.checked_labels[d.checked]}</span>
+      <span class="price">${d.unavailable ? "out of stock (last seen " + money(d.price) + ")" : money(d.price)}</span><span class="checked">checked ${db.checked_labels[d.checked]}</span>
       <span class="rating">${stars(d.rating)} ${d.rating} <span class="count">(${num(d.ratings_count)} ratings)</span></span>
       ${d.low_ratings ? '<span class="flag">⚠ few ratings so far</span>' : ''}
     </div>
@@ -99,7 +99,7 @@ function renderList(list, db, cat, cats) {
 </article>`;
   }).join('\n');
   const head = fm.cols.map(c => `<th>${esc(c.label)}</th>`).join('');
-  const rows = picks.map(p => { const d = p.prod; return `<tr><td class="c-rank">${p.rank}</td><td class="c-name"><a href="#pick-${p.rank}">${esc(d.name)}</a></td><td>${esc(p.label.replace(/^best (for )?/, ''))}</td>${fm.cols.map(c => `<td>${esc(dash(d.attrs[c.key]))}</td>`).join('')}<td class="c-price">${money(d.price)}</td><td>${d.rating} <span class="count">(${num(d.ratings_count)})</span></td></tr>`; }).join('');
+  const rows = picks.map(p => { const d = p.prod; return `<tr><td class="c-rank">${p.rank}</td><td class="c-name"><a href="#pick-${p.rank}">${esc(d.name)}</a></td><td>${esc(p.label.replace(/^best (for )?/, ''))}</td>${fm.cols.map(c => `<td>${esc(dash(d.attrs[c.key]))}</td>`).join('')}<td class="c-price">${d.unavailable ? "oos" : money(d.price)}</td><td>${d.rating} <span class="count">(${num(d.ratings_count)})</span></td></tr>`; }).join('');
   const body = `
 <section class="hero"><div class="wrap">
   <p class="crumbs"><a href="/">home</a> / <a href="/${cat.slug}/">${esc(cat.name)}</a></p>

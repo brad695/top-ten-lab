@@ -1,12 +1,13 @@
 {
  "checked_labels": {
   "2026-11-20": "nov 20, 2026",
-  "2026-11-21": "nov 21, 2026"
+  "2026-11-21": "nov 21, 2026",
+  "2026-11-30": "nov 30, 2026"
  },
  "sources": {
-  "coffee": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)",
-  "cleaning": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)",
-  "yard": "amazon.com product pages (price, stock, star rating, rating count) checked 2026-11-21 ~10 pm CT (black friday week)"
+  "coffee": "amazon.com product pages (price, stock, star rating, rating count); checked 2026-11-30 where reachable, else 2026-11-21",
+  "cleaning": "amazon.com product pages (price, stock, star rating, rating count); checked 2026-11-30 where reachable, else 2026-11-21",
+  "yard": "amazon.com product pages (price, stock, star rating, rating count); checked 2026-11-30 where reachable, else 2026-11-21"
  },
  "products": {
   "B0B1JPPG2L": {
@@ -14,10 +15,10 @@
    "model": "bes450bss",
    "brand": "breville",
    "category": "coffee",
-   "price": 299.95,
-   "checked": "2026-11-21",
-   "rating": 4.0,
-   "ratings_count": 2740,
+   "price": 249.95,
+   "checked": "2026-11-30",
+   "rating": 4,
+   "ratings_count": 2748,
    "attrs": {
     "type": "semi-auto",
     "grinder": "none",
@@ -71,10 +72,10 @@
    "model": null,
    "brand": "de'longhi",
    "category": "coffee",
-   "price": 449.95,
-   "checked": "2026-11-21",
+   "price": 382.49,
+   "checked": "2026-11-30",
    "rating": 4.6,
-   "ratings_count": 71,
+   "ratings_count": 76,
    "attrs": {
     "type": "semi-auto",
     "grinder": "conical, 15",
@@ -101,10 +102,10 @@
    "model": "bes500bss",
    "brand": "breville",
    "category": "coffee",
-   "price": 489.97,
-   "checked": "2026-11-21",
+   "price": 399.95,
+   "checked": "2026-11-30",
    "rating": 4.1,
-   "ratings_count": 3062,
+   "ratings_count": 3065,
    "attrs": {
     "type": "semi-auto",
     "grinder": "none",
@@ -131,9 +132,9 @@
    "brand": "casabrews",
    "category": "coffee",
    "price": 111.99,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.3,
-   "ratings_count": 8463,
+   "ratings_count": 8487,
    "attrs": {
     "type": "semi-auto",
     "grinder": "none",
@@ -160,7 +161,7 @@
    "brand": "amzchef",
    "category": "coffee",
    "price": 199.48,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.3,
    "ratings_count": 1313,
    "attrs": {
@@ -218,9 +219,9 @@
    "brand": "casabrews",
    "category": "coffee",
    "price": 180.49,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.5,
-   "ratings_count": 938,
+   "ratings_count": 955,
    "attrs": {
     "type": "semi-auto",
     "grinder": "none",
@@ -246,10 +247,10 @@
    "model": "ep2330/14",
    "brand": "philips",
    "category": "coffee",
-   "price": 499.99,
-   "checked": "2026-11-21",
-   "rating": 4.2,
-   "ratings_count": 79,
+   "price": 382.49,
+   "checked": "2026-11-30",
+   "rating": 4.3,
+   "ratings_count": 81,
    "attrs": {
     "type": "super-auto",
     "grinder": "ceramic",
@@ -275,9 +276,9 @@
    "brand": "nespresso",
    "category": "coffee",
    "price": 179.95,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.5,
-   "ratings_count": 5120,
+   "ratings_count": 5126,
    "attrs": {
     "type": "capsule",
     "grinder": "n/a",
@@ -336,9 +337,9 @@
    "brand": "eufy",
    "category": "cleaning",
    "price": 569.96,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.4,
-   "ratings_count": 59680,
+   "ratings_count": 59693,
    "attrs": {
     "suction": "20,000 Pa",
     "dock": "empties, washes, dries, refills",
@@ -368,9 +369,9 @@
    "brand": "ecovacs",
    "category": "cleaning",
    "price": 499.0,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.4,
-   "ratings_count": 652,
+   "ratings_count": 709,
    "attrs": {
     "suction": "30,000 Pa",
     "dock": "self-washing roller",
@@ -399,9 +400,9 @@
    "brand": "dreame",
    "category": "cleaning",
    "price": 474.98,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.3,
-   "ratings_count": 1053,
+   "ratings_count": 1092,
    "attrs": {
     "suction": "25,000 Pa",
     "dock": "self-cleaning, all-in-one",
@@ -422,7 +423,8 @@
     "page": "https://www.dreametech.com/products/l40-ultra-gen2-robot-vacuum",
     "file": "https://www.dreametech.com/cdn/shop/files/L40_Ultra_Gen2-white_1200x1200.webp?v=1765353165",
     "fetched": "2026-11-21"
-   }
+   },
+   "unavailable": true
   },
   "B0G64MM1HM": {
    "name": "roborock saros 20",
@@ -430,9 +432,9 @@
    "brand": "roborock",
    "category": "cleaning",
    "price": 989.99,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.2,
-   "ratings_count": 4217,
+   "ratings_count": 4236,
    "attrs": {
     "suction": "36,000 Pa",
     "dock": "212°F mop wash, hot-air dry",
@@ -461,9 +463,9 @@
    "brand": "roborock",
    "category": "cleaning",
    "price": 379.99,
-   "checked": "2026-11-21",
-   "rating": 4.0,
-   "ratings_count": 2098,
+   "checked": "2026-11-30",
+   "rating": 4,
+   "ratings_count": 2177,
    "attrs": {
     "suction": "18,500 Pa",
     "dock": "empties, washes + dries mop",
@@ -490,9 +492,9 @@
    "brand": "shark",
    "category": "cleaning",
    "price": 259.99,
-   "checked": "2026-11-21",
-   "rating": 4.0,
-   "ratings_count": 34851,
+   "checked": "2026-11-30",
+   "rating": 4,
+   "ratings_count": 34917,
    "attrs": {
     "suction": "—",
     "dock": "bagless self-empty",
@@ -521,9 +523,9 @@
    "brand": "roborock",
    "category": "cleaning",
    "price": 199.99,
-   "checked": "2026-11-21",
-   "rating": 4.0,
-   "ratings_count": 25712,
+   "checked": "2026-11-30",
+   "rating": 4,
+   "ratings_count": 25755,
    "attrs": {
     "suction": "10,000 Pa",
     "dock": "self-empty",
@@ -544,17 +546,18 @@
     "page": "https://us.roborock.com/products/roborock-q7-m5-plus",
     "file": "https://us.roborock.com/cdn/shop/files/Talc_C_Pro_B_Set_11d6b30a-032c-42c4-a122-daaf14ae99a6_1200x1200.jpg?v=1757903621",
     "fetched": "2026-11-21"
-   }
+   },
+   "unavailable": true
   },
   "B0DX6KZR9T": {
    "name": "irobot roomba 105 vac",
    "model": null,
    "brand": "irobot",
    "category": "cleaning",
-   "price": 141.55,
-   "checked": "2026-11-21",
+   "price": 139,
+   "checked": "2026-11-30",
    "rating": 4.1,
-   "ratings_count": 33324,
+   "ratings_count": 32779,
    "attrs": {
     "suction": "—",
     "dock": "charging only",
@@ -581,9 +584,9 @@
    "brand": "lefant",
    "category": "cleaning",
    "price": 85.49,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.1,
-   "ratings_count": 16430,
+   "ratings_count": 16442,
    "attrs": {
     "suction": "—",
     "dock": "charging only",
@@ -641,10 +644,10 @@
    "model": "lb7654",
    "brand": "ego",
    "category": "yard",
-   "price": 299.0,
-   "checked": "2026-11-21",
+   "price": 279,
+   "checked": "2026-11-30",
    "rating": 4.4,
-   "ratings_count": 3598,
+   "ratings_count": 3604,
    "attrs": {
     "airflow": "765 CFM",
     "speed": "200 MPH",
@@ -674,9 +677,9 @@
    "brand": "greenworks",
    "category": "yard",
    "price": 129.99,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.6,
-   "ratings_count": 488,
+   "ratings_count": 693,
    "attrs": {
     "airflow": "450 CFM",
     "speed": "120 MPH",
@@ -695,17 +698,18 @@
    "image_source": {
     "type": "placeholder",
     "reason": "greenworks US product page 404; Canada page is a different SKU"
-   }
+   },
+   "unavailable": true
   },
   "B0DSFB2WBB": {
    "name": "ego power+ 880 cfm blower",
    "model": "lb8803-2",
    "brand": "ego",
    "category": "yard",
-   "price": 379.0,
-   "checked": "2026-11-21",
-   "rating": 4.6,
-   "ratings_count": 656,
+   "price": 379,
+   "checked": "2026-11-30",
+   "rating": 4.5,
+   "ratings_count": 664,
    "attrs": {
     "airflow": "880 CFM",
     "speed": "200 MPH",
@@ -733,8 +737,8 @@
    "model": "xbu02z",
    "brand": "makita",
    "category": "yard",
-   "price": 159.99,
-   "checked": "2026-11-21",
+   "price": 179.99,
+   "checked": "2026-11-30",
    "rating": 4.6,
    "ratings_count": 731,
    "attrs": {
@@ -797,9 +801,9 @@
    "brand": "worx",
    "category": "yard",
    "price": 69.99,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.3,
-   "ratings_count": 3871,
+   "ratings_count": 3878,
    "attrs": {
     "airflow": "360 CFM",
     "speed": "—",
@@ -825,10 +829,10 @@
    "model": "ry40lb01b",
    "brand": "ryobi",
    "category": "yard",
-   "price": 118.92,
-   "checked": "2026-11-21",
+   "price": 100.99,
+   "checked": "2026-11-30",
    "rating": 4.6,
-   "ratings_count": 332,
+   "ratings_count": 338,
    "attrs": {
     "airflow": "550 CFM",
     "speed": "120 MPH",
@@ -856,9 +860,9 @@
    "brand": "black+decker",
    "category": "yard",
    "price": 67.13,
-   "checked": "2026-11-21",
+   "checked": "2026-11-30",
    "rating": 4.1,
-   "ratings_count": 18545,
+   "ratings_count": 18554,
    "attrs": {
     "airflow": "—",
     "speed": "130 MPH",
@@ -885,10 +889,10 @@
    "model": "970 56 99-04",
    "brand": "husqvarna",
    "category": "yard",
-   "price": 323.4,
-   "checked": "2026-11-21",
+   "price": 379,
+   "checked": "2026-11-30",
    "rating": 4.3,
-   "ratings_count": 724,
+   "ratings_count": 727,
    "attrs": {
     "airflow": "800 CFM",
     "speed": "200 MPH",

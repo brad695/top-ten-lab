@@ -4,7 +4,7 @@ seo_title: best robot vacuums (2026): 10 picks ranked, $85 to $990
 slug: best-robot-vacuums
 category: cleaning
 no: 002
-updated: nov 21, 2026
+updated: nov 30, 2026
 focus: robot vacuums
 item: robot
 columns: suction=suction, dock=dock, mop=mop, nav=navigation
@@ -22,15 +22,15 @@ the best all-rounder for the money: a self-cleaning roller mop, a dock that empt
 catch: 15,000 Pa is mid-pack on paper, and the hands-off figure of up to 75 days is eufy's claim.
 
 ::pick 2 | B0FK2HPNCB | best for large homes
-the c28's bigger sibling. it steps up to 20,000 Pa and adds an arm that reaches out to scrub corners, automatic water refill, 125 minutes of runtime and memory for 5 floor plans. it's the most-rated robot on this list (59,680 ratings, 4.4 stars).
+the c28's bigger sibling. it steps up to 20,000 Pa and adds an arm that reaches out to scrub corners, automatic water refill, 125 minutes of runtime and memory for 5 floor plans. it's the most-rated robot on this list (59,693 ratings, 4.4 stars).
 catch: about $190 more than the c28, and it's on 2.4GHz wi-fi only.
 
 ::pick 3 | B0GJ5S4V78 | best for mopping
 a 10.6-inch roller mop that washes itself while it scrubs, extends 0.6 inches past the body for baseboards, and lifts 0.6 inches on carpet. it also has the highest listed suction under $900, 30,000 Pa, and owners rate it 4.4.
-catch: only 652 ratings so far, and the listing doesn't name the navigation type.
+catch: only 709 ratings so far, and the listing doesn't name the navigation type.
 
 ::pick 4 | B0FSJPFDPV | best for corners
-the brush and mop both extend to reach corners and under furniture. you get 25,000 Pa, 4 carpet modes and a self-cleaning dock for under $500, with 4.3 stars across 1,053 ratings.
+the brush and mop both extend to reach corners and under furniture. you get 25,000 Pa, 4 carpet modes and a self-cleaning dock for under $500 (last seen; out of stock on amazon right now), with 4.3 stars across 1,092 ratings.
 catch: the 231-minute runtime is quiet mode only, per the listing.
 
 ::pick 5 | B0G64MM1HM | best premium
@@ -46,13 +46,13 @@ no bags to buy: the base holds up to 30 days of debris with HEPA filtration. you
 catch: no mop, and shark doesn't list a suction number.
 
 ::pick 8 | B0DWX69JVG | best budget self-empty
-LiDAR mapping, a self-emptying dock with a 2.7L bag that roborock says lasts 7–9 weeks, and basic mopping for about $200. it has 25,712 ratings behind it.
+LiDAR mapping, a self-emptying dock with a 2.7L bag that roborock says lasts 7–9 weeks, and basic mopping for about $200 (last seen; out of stock on amazon right now). it has 25,755 ratings behind it.
 catch: 4.0 stars, and the dock only empties the bin. cleaning the mop is on you.
 
 ::pick 9 | B0DX6KZR9T | best simple vacuum
-no dock tricks, just a roomba with LiDAR mapping, room targeting and keep-out zones in the app, for about $140. it holds 4.1 stars across 33,324 ratings.
+no dock tricks, just a roomba with LiDAR mapping, room targeting and keep-out zones in the app, for about $139. it holds 4.1 stars across 32,779 ratings.
 catch: no self-empty and no mop. you empty the bin yourself.
 
 ::pick 10 | B08R9LK9K3 | best under $100
-a 2.99-inch tall, 11-inch wide puck that gets under beds and sofas, runs up to 120 minutes, and keeps to a schedule from the app. it holds 4.1 stars across 16,430 ratings.
+a 2.99-inch tall, 11-inch wide puck that gets under beds and sofas, runs up to 120 minutes, and keeps to a schedule from the app. it holds 4.1 stars across 16,442 ratings.
 catch: no LiDAR. it steers with infrared anti-collision sensors instead of a room map.
